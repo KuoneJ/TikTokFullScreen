@@ -46,6 +46,16 @@
 @interface AWEFeedTableView : UIView
 @end
 
+// 0.1.1：TikTok 里确认存在的 feed 控制器（BandarHL/BHTikTok、
+// raulsaeed/BHTikTokPlusPlus、tuxi/TikTok-Tweaks 三份公开头文件
+// 都有；BHTikTok++ hook 过 AWENewFeedTableViewController，
+// tuxi hook 过它和 AWEFeedContainerViewController）。
+@interface AWENewFeedTableViewController : UIViewController
+@end
+
+@interface AWEFeedContainerViewController : UIViewController
+@end
+
 @interface UITabBar (TikTokFullScreen)
 - (void)tfs_makeTransparent;
 @end
