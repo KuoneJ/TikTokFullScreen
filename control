@@ -1,0 +1,10 @@
+Package: com.hierarch.tiktokfullscreen
+Name: TikTokFullScreen
+Version: 0.1.0
+Architecture: iphoneos-arm
+Description: TikTok 全屏：底部导航栏背景透明，视频铺满全屏，图标保留。Always-on，无设置。
+Section: Tweaks
+Depends: firmware (>= 14.0), mobilesubstrate
+Maintainer: hierarch
+Author: hierarch
+Priority: optional
